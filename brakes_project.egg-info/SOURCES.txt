@@ -1,0 +1,6 @@
+setup.py
+brakes_project.egg-info/PKG-INFO
+brakes_project.egg-info/SOURCES.txt
+brakes_project.egg-info/dependency_links.txt
+brakes_project.egg-info/top_level.txt
+main_component/__init__.py
