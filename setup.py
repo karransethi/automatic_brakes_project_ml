@@ -1,7 +1,8 @@
 from setuptools import find_packages, setup
+from typing import List
 
-def get_reqs()->list[str]:
-    req_list = list[str] = []
+def get_reqs()->List[str]:
+    req_list : List[str] = []
     return req_list
 
 setup (
